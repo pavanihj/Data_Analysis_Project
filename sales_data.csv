@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Price,Quantity,City
+101,Laptop,Electronics,55000,1,Bangalore
+102,Mobile,Electronics,25000,2,Chennai
+103,Chair,Furniture,5000,4,Hyderabad
+104,Table,Furniture,7000,2,Chennai
+105,Mobile,Electronics,25000,1,Bangalore
+106,Laptop,Electronics,55000,1,Delhi
+107,Chair,Furniture,5000,3,Mumbai
+108,Table,Furniture,7000,1,Chennai
+109,Mobile,Electronics,25000,2,Delhi
+110,Laptop,Electronics,55000,1,Bangalore
